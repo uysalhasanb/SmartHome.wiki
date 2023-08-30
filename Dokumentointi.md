@@ -1,0 +1,9 @@
+#Dokumentaatio
+Dokumentaation tarkoituksena on kertoa, mitä on tehty, ei niinkään miten asiat on tehty. Dokumentaation persuteella toisen ammattilaisen pitäisi pystyä luomaan sovellus tai tietojärjestelmä uudelleen. Dokumentin pitäisi sisältää seuraavat asiat:
+
+* Määrittelytä tietotarpeet ja tietovarastot
+* Suunnittelusta valitut arkkitehtuurit ja alustat
+* Toteutuksessa riittää, että ohjelmakoodi ja konfiguraatiotiedostot on kommentoitu
+* Testausvaiheessa kirjataan testien lopputulokset ja tallennetaan testimoduulien koodi repositorioon
+* Jos koodia katselmoidaan ja siitä tehdään pöytäkirja, se liitetään dokumentaatioon
+* Joskus tehdään ns. esitutkimus, jossa kerätään käytettävien työkalujen ja kirjastojen manuaalit, nykyisin kirjataan linkit työkalujen sivustoihin. 
