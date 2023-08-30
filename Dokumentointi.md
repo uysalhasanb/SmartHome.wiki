@@ -7,3 +7,6 @@ Dokumentaation tarkoituksena on kertoa, mitä on tehty, ei niinkään miten asia
 * Testausvaiheessa kirjataan testien lopputulokset ja tallennetaan testimoduulien koodi repositorioon
 * Jos koodia katselmoidaan ja siitä tehdään pöytäkirja, se liitetään dokumentaatioon
 * Joskus tehdään ns. esitutkimus, jossa kerätään käytettävien työkalujen ja kirjastojen manuaalit, nykyisin kirjataan linkit työkalujen sivustoihin. 
+
+## Dokumenttien tallenntaminen
+Työaikainen dokumentaatio voidaan sijoittaa sovelluskehityshaaran (development) alle tehtyihin moduulikohtaisiin haaroihin (feature). Kun julkaistaan uusi versio (ja mahdollisesti tuhotaan sovelluskehityshaara), dokumentaatiota siistitään ja yhdenmukaistetaan kokoamalla moduulikohtaiset dokumentit yhdeksi versiokohtaiseksi dokumentiksi.
